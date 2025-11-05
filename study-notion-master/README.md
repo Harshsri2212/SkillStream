@@ -1,6 +1,6 @@
 
 # StudyNotion - EdTech Platform
-:rocket: [Link to website][https://studynotion512.vercel.app/]
+
 
 
 ![Main Page](images/mainpage.png)
